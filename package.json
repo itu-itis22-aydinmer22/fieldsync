@@ -1,0 +1,17 @@
+{
+  "name": "fieldsync",
+  "private": true,
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "server": "npm run dev -w @fieldsync/server",
+    "mobile": "npm start -w mobile",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test -w @fieldsync/server",
+    "test:chaos": "npm run chaos -w @fieldsync/server",
+    "test:mutations": "npm run mutations -w @fieldsync/server"
+  }
+}
